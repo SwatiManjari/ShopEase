@@ -5,7 +5,7 @@ function Cart({ cart }) {
 
   const cartItem = cart.map((item) => {
     return (
-      <div key={item.id}>
+      <div className="cart-item" key={item.id}>
         <h2>{item.name}</h2>
         <img src={item.image} alt={item.name} />
         <p>{item.category}</p>
@@ -14,7 +14,12 @@ function Cart({ cart }) {
     );
   });
 
-  return <div>{cartItem}</div>;
+  return (
+    <div className="cart-list">
+      <h1>Your Shopping Cart</h1>
+      {cartItem}
+    </div>
+  );
 }
 
 export default Cart;

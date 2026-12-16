@@ -7,7 +7,7 @@ function ProductList({ addToCart }) {
       <ProductCard key={product.id} product={product} addToCart={addToCart} />
     );
   });
-  return <div>{ProductList1}</div>;
+  return <div className="products-grid">{ProductList1}</div>;
 }
 
 export default ProductList;

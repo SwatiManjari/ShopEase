@@ -2,7 +2,7 @@ import { NavLink } from "react-router";
 
 function Navbar() {
   return (
-    <div>
+    <nav>
       <h1>ShopEase</h1>
       <NavLink to="/" className={({ isActive }) => (isActive ? "active" : "")}>
         Home
@@ -19,7 +19,7 @@ function Navbar() {
       >
         Cart
       </NavLink>
-    </div>
+    </nav>
   );
 }
 
