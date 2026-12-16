@@ -1,8 +1,16 @@
+import { Routes, Route } from "react-router";
+import Home from "./pages/Home.jsx";
+import Products from "./pages/Products.jsx";
+import Navbar from "./components/Navbar.jsx";
+
 function App() {
   return (
     <div>
-      <h1>ShopEase</h1>
-      <p>Your Shopping Destination</p>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/products" element={<Products />} />
+      </Routes>
     </div>
   );
 }

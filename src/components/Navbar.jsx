@@ -1,0 +1,26 @@
+import { NavLink } from "react-router";
+
+function Navbar() {
+  return (
+    <div>
+      <h1>ShopEase</h1>
+      <NavLink to="/" className={({ isActive }) => (isActive ? "active" : "")}>
+        Home
+      </NavLink>
+      <NavLink
+        to="/products"
+        className={({ isActive }) => (isActive ? "active" : "")}
+      >
+        Products
+      </NavLink>
+      <NavLink
+        to="/cart"
+        className={({ isActive }) => (isActive ? "active" : "")}
+      >
+        Cart
+      </NavLink>
+    </div>
+  );
+}
+
+export default Navbar;
