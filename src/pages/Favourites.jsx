@@ -1,4 +1,4 @@
-function Favourites({ favourites }) {
+function Favourites({ favourites, removeFromFavourites }) {
   return (
     <div>
       <h1>My Favourites</h1>
@@ -10,6 +10,9 @@ function Favourites({ favourites }) {
             <img src={product.image} alt={product.name} />
             <p>{product.price}</p>
             <p>{product.category}</p>
+            <button onClick={() => removeFromFavourites(product.id)}>
+              Remove from Favourites
+            </button>
           </div>
         );
       })}

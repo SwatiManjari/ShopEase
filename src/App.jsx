@@ -20,6 +20,9 @@ function App() {
       setFavourites([...favourites, product]);
     }
   }
+  function removeFromFavourites(productId) {
+    setFavourites(favourites.filter((item) => item.id !== productId));
+  }
   return (
     <div>
       <Navbar />
@@ -39,7 +42,12 @@ function App() {
         <Route path="/categories" element={<Categories />} />
         <Route
           path="/favourites"
-          element={<Favourites favourites={favourites} />}
+          element={
+            <Favourites
+              favourites={favourites}
+              removeFromFavourites={removeFromFavourites}
+            />
+          }
         />
       </Routes>
     </div>
