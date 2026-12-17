@@ -3,6 +3,7 @@ import Home from "./pages/Home.jsx";
 import Products from "./pages/Products.jsx";
 import Cart from "./pages/Cart.jsx";
 import Navbar from "./components/Navbar.jsx";
+import ProductDetails from "./pages/ProductDetails";
 import { useState } from "react";
 
 function App() {
@@ -17,6 +18,10 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products addToCart={addToCart} />} />
         <Route path="/cart" element={<Cart cart={cart} />} />
+        <Route
+          path="/products/:id"
+          element={<ProductDetails addToCart={addToCart} />}
+        />
       </Routes>
     </div>
   );
