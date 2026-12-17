@@ -314,6 +314,65 @@ body {
   color: #647568;
   margin-bottom: 6px;
 }
+
+.product-details-page {
+  padding: 50px 40px;
+}
+
+.product-details-card {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(41, 75, 53, 0.1);
+}
+
+.product-details-card img {
+  width: 45%;
+  height: 350px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.product-details-info {
+  flex: 1;
+}
+
+.product-details-info h1 {
+  color: #294b35;
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.details-price {
+  color: #294b35;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.details-category {
+  color: #647568;
+  margin-bottom: 25px;
+}
+
+.product-details-info button {
+  padding: 12px 25px;
+  background-color: #527a5a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.product-details-info button:hover {
+  background-color: #294b35;
+}
+
 .favourites-page {
   padding: 35px 40px;
 }
@@ -458,4 +517,106 @@ body {
 
 .continue-shopping-btn:hover {
   background-color: #294b35;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .navbar {
+    padding: 18px 25px;
+  }
+
+  .navbar-links {
+    gap: 18px;
+  }
+
+  .hero-section h1 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 650px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 15px;
+  }
+
+  .navbar-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 22px;
+  }
+
+  .navbar-links a {
+    font-size: 14px;
+  }
+
+  /* Products page */
+  .products-page {
+    padding: 25px 18px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .product-card {
+    width: 100%;
+  }
+
+  .product-card img {
+    height: 200px;
+  }
+
+  /* Homepage */
+  .home-page {
+    padding: 20px 15px;
+  }
+
+  .hero-section {
+    padding: 50px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 30px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .featured-section {
+    margin-top: 35px;
+  }
+
+  .product-details-page {
+    padding: 25px 18px;
+  }
+
+  .product-details-card {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .product-details-card img {
+    width: 100%;
+    height: 230px;
+  }
+
+  .product-details-info {
+    width: 100%;
+  }
+
+  .product-details-info h1 {
+    font-size: 24px;
+  }
 }

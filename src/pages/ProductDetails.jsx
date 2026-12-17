@@ -10,13 +10,20 @@ function ProductDetails({ addToCart }) {
   if (!product) {
     return <h1>Product Not Found!</h1>;
   }
+
   return (
-    <div>
-      <h1>{product.name}</h1>
-      <img src={product.image} />
-      <p>{product.price}</p>
-      <p>{product.category}</p>
-      <button onClick={() => addToCart(product)}>Add to Cart</button>
+    <div className="product-details-page">
+      <div className="product-details-card">
+        <img src={product.image} alt={product.name} />
+
+        <div className="product-details-info">
+          <h1>{product.name}</h1>
+          <p className="details-price">₹{product.price}</p>
+          <p className="details-category">{product.category}</p>
+
+          <button onClick={() => addToCart(product)}>Add to Cart</button>
+        </div>
+      </div>
     </div>
   );
 }
