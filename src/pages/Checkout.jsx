@@ -1,6 +1,8 @@
 import { useState } from "react";
+import { useNavigate } from "react-router";
 
 function Checkout() {
+  const navigate = useNavigate();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [address, setAddress] = useState("");
@@ -11,10 +13,7 @@ function Checkout() {
       alert("Please fill in all fields!");
       return;
     }
-    setSubmitted(true);
-    console.log(name);
-    console.log(email);
-    console.log(address);
+    navigate("/orderSuccess");
   }
   return (
     <div className="checkout-page">

@@ -7,6 +7,7 @@ import ProductDetails from "./pages/ProductDetails";
 import Categories from "./pages/Categories";
 import Favourites from "./pages/Favourites.jsx";
 import Checkout from "./pages/Checkout.jsx";
+import OrderSuccess from "./pages/OrderSuccess.jsx";
 import { useState } from "react";
 
 function App() {
@@ -51,6 +52,7 @@ function App() {
           }
         />
         <Route path="/checkout" element={<Checkout />} />
+        <Route path="/orderSuccess" element={<OrderSuccess />} />
       </Routes>
     </div>
   );
