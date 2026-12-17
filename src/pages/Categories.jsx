@@ -8,19 +8,25 @@ function Categories() {
     ? products.filter((product) => product.category === selectedCategory)
     : products;
   return (
-    <div>
-      <h1>Shop By Category</h1>
-      <button onClick={() => setSelectedCategory("")}>All</button>
+    <div className="categories-page">
+      <h1 className="categories-title">Shop By Category</h1>
+      <button className="category-btn" onClick={() => setSelectedCategory("")}>
+        All
+      </button>
       {categories.map((category) => {
         return (
-          <button key={category} onClick={() => setSelectedCategory(category)}>
+          <button
+            className="category-btn"
+            key={category}
+            onClick={() => setSelectedCategory(category)}
+          >
             {category}
           </button>
         );
       })}
       {filteredProducts.map((product) => {
         return (
-          <div>
+          <div className="category-product">
             <h1>{product.name}</h1>
             <img src={product.image} />
             <p>{product.price}</p>
