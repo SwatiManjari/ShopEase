@@ -268,3 +268,62 @@ nav a.active {
 .favourite-product button:hover {
   background-color: #294b35;
 }
+.checkout-page {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 35px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(41, 75, 53, 0.1);
+}
+
+.checkout-title {
+  color: #294b35;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.checkout-description {
+  color: #647568;
+  margin-bottom: 25px;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.checkout-form input {
+  padding: 13px;
+  border: 1px solid #cbd8c9;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.checkout-form input:focus {
+  border-color: #527a5a;
+  box-shadow: 0 0 5px rgba(82, 122, 90, 0.2);
+}
+
+.checkout-form button {
+  padding: 13px;
+  background-color: #527a5a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.checkout-form button:hover {
+  background-color: #294b35;
+}
+
+.success-message {
+  color: #294b35;
+  margin-top: 20px;
+  text-align: center;
+}

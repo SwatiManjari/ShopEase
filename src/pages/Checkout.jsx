@@ -17,10 +17,10 @@ function Checkout() {
     console.log(address);
   }
   return (
-    <div>
-      <h1>Checkout</h1>
-      <p>Complete your order below.</p>
-      <form onSubmit={handleSubmit}>
+    <div className="checkout-page">
+      <h1 className="checkout-title">Checkout</h1>
+      <p className="checkout-description">Complete your order below.</p>
+      <form onSubmit={handleSubmit} className="checkout-form">
         <input
           type="text"
           placeholder="Enter your Name"
@@ -41,7 +41,9 @@ function Checkout() {
         />
         <button type="submit">Submit</button>
       </form>
-      {submitted && <h2>Order Placed Successfully!</h2>}
+      {submitted && (
+        <h2 className="success-message">Order Placed Successfully!</h2>
+      )}
     </div>
   );
 }
