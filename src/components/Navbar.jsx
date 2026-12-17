@@ -19,6 +19,12 @@ function Navbar() {
       >
         Cart
       </NavLink>
+      <NavLink
+        to="/categories"
+        className={({ isActive }) => (isActive ? "active" : "")}
+      >
+        Categories
+      </NavLink>
     </nav>
   );
 }
