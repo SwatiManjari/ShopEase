@@ -3,7 +3,7 @@ import { Link } from "react-router";
 function ProductCard({ product, addToCart, addToFavourites }) {
   return (
     <div className="product-card">
-      <Link to={`/products/${product.id}`}>
+      <Link to={`/products/${product.id}`} className="product-name">
         <h1>{product.name}</h1>
       </Link>
       <p>{product.price}</p>
