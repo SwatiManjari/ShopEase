@@ -1,11 +1,12 @@
 import { Routes, Route } from "react-router";
+import Navbar from "./components/Navbar.jsx";
 import Home from "./pages/Home.jsx";
 import Products from "./pages/Products.jsx";
 import Cart from "./pages/Cart.jsx";
-import Navbar from "./components/Navbar.jsx";
 import ProductDetails from "./pages/ProductDetails";
 import Categories from "./pages/Categories";
 import Favourites from "./pages/Favourites.jsx";
+import Checkout from "./pages/Checkout.jsx";
 import { useState } from "react";
 
 function App() {
@@ -49,6 +50,7 @@ function App() {
             />
           }
         />
+        <Route path="/checkout" element={<Checkout />} />
       </Routes>
     </div>
   );

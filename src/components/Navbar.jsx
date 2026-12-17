@@ -31,6 +31,12 @@ function Navbar() {
       >
         Favourites
       </NavLink>
+      <NavLink
+        to="/checkout"
+        className={({ isActive }) => (isActive ? "active" : "")}
+      >
+        Checkout
+      </NavLink>
     </nav>
   );
 }
