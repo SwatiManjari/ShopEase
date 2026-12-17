@@ -327,3 +327,39 @@ nav a.active {
   margin-top: 20px;
   text-align: center;
 }
+.order-success {
+  max-width: 650px;
+  margin: 100px auto;
+  padding: 50px 35px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 18px rgba(41, 75, 53, 0.1);
+}
+
+.order-success-title {
+  color: #294b35;
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.order-success-description {
+  color: #647568;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.continue-shopping-btn {
+  padding: 13px 25px;
+  background-color: #527a5a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.continue-shopping-btn:hover {
+  background-color: #294b35;
+}
