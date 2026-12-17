@@ -25,6 +25,12 @@ function Navbar() {
       >
         Categories
       </NavLink>
+      <NavLink
+        to="/favourites"
+        className={({ isActive }) => (isActive ? "active" : "")}
+      >
+        Favourites
+      </NavLink>
     </nav>
   );
 }

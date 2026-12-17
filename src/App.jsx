@@ -5,25 +5,42 @@ import Cart from "./pages/Cart.jsx";
 import Navbar from "./components/Navbar.jsx";
 import ProductDetails from "./pages/ProductDetails";
 import Categories from "./pages/Categories";
+import Favourites from "./pages/Favourites.jsx";
 import { useState } from "react";
 
 function App() {
   const [cart, setCart] = useState([]);
+  const [favourites, setFavourites] = useState([]);
   function addToCart(product) {
     setCart([...cart, product]);
+  }
+  function addToFavourites(product) {
+    const alreadyExists = favourites.some((item) => item.id === product.id);
+    if (!alreadyExists) {
+      setFavourites([...favourites, product]);
+    }
   }
   return (
     <div>
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/products" element={<Products addToCart={addToCart} />} />
+        <Route
+          path="/products"
+          element={
+            <Products addToCart={addToCart} addToFavourites={addToFavourites} />
+          }
+        />
         <Route path="/cart" element={<Cart cart={cart} />} />
         <Route
           path="/products/:id"
           element={<ProductDetails addToCart={addToCart} />}
         />
         <Route path="/categories" element={<Categories />} />
+        <Route
+          path="/favourites"
+          element={<Favourites favourites={favourites} />}
+        />
       </Routes>
     </div>
   );

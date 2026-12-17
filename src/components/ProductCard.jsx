@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 
-function ProductCard({ product, addToCart }) {
+function ProductCard({ product, addToCart, addToFavourites }) {
   return (
     <div className="product-card">
       <Link to={`/products/${product.id}`}>
@@ -10,6 +10,9 @@ function ProductCard({ product, addToCart }) {
       <p>{product.category}</p>
       <img src={product.image} />
       <button onClick={() => addToCart(product)}>Add To Cart</button>
+      <button onClick={() => addToFavourites(product)}>
+        Add to Favourites
+      </button>
     </div>
   );
 }

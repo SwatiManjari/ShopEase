@@ -1,0 +1,20 @@
+function Favourites({ favourites }) {
+  return (
+    <div>
+      <h1>My Favourites</h1>
+      <p>Your favourite products will appear here.</p>
+      {favourites.map((product) => {
+        return (
+          <div key={product.id}>
+            <h2>{product.name}</h2>
+            <img src={product.image} alt={product.name} />
+            <p>{product.price}</p>
+            <p>{product.category}</p>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+export default Favourites;
