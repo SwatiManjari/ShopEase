@@ -15,6 +15,10 @@ function ProductList({ addToCart, addToFavourites, searchTerm }) {
       />
     );
   });
+  if (filteredProducts.length === 0) {
+    return <p className="no-products">No products found.</p>;
+  }
+
   return <div className="products-grid">{ProductList1}</div>;
 }
 
