@@ -1,0 +1,11 @@
+services:
+  shopease-dev:
+    build: 
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: shopease-dev-container_name
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
