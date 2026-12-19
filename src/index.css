@@ -960,3 +960,17 @@ body {
 .product-search::placeholder {
   color: #89958a;
 }
+
+.no-products {
+  text-align: center;
+  font-size: 17px;
+  color: #68776a;
+  padding: 40px 15px;
+}
+
+@media (max-width: 650px) {
+  .product-search {
+    max-width: 100%;
+    margin: 20px auto 25px;
+  }
+}
