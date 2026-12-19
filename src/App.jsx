@@ -8,11 +8,20 @@ import Categories from "./pages/Categories";
 import Favourites from "./pages/Favourites.jsx";
 import Checkout from "./pages/Checkout.jsx";
 import OrderSuccess from "./pages/OrderSuccess.jsx";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 function App() {
-  const [cart, setCart] = useState([]);
+  const [cart, setCart] = useState(() => {
+    const savedCart = localStorage.getItem("cart");
+    return savedCart ? JSON.parse(savedCart) : [];
+  });
+
   const [favourites, setFavourites] = useState([]);
+
+  useEffect(() => {
+    localStorage.setItem("cart", JSON.stringify(cart));
+  }, [cart]);
+
   function addToCart(product) {
     setCart((prevCart) => {
       const existingItem = prevCart.find((item) => item.id === product.id);
