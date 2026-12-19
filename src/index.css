@@ -920,3 +920,19 @@ body {
     font-size: 14px;
   }
 }
+
+.remove-cart-btn {
+  background-color: #fce8e6;
+  color: #b42318;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.remove-cart-btn:hover {
+  background-color: #f5ceca;
+}

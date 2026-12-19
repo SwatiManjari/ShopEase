@@ -1,8 +1,11 @@
 import products from "../data/products";
 import ProductCard from "./ProductCard";
 
-function ProductList({ addToCart, addToFavourites }) {
-  const ProductList1 = products.map((product) => {
+function ProductList({ addToCart, addToFavourites, searchTerm }) {
+  const filteredProducts = products.filter((product) =>
+    product.name.toLowerCase().includes(searchTerm.toLowerCase()),
+  );
+  const ProductList1 = filteredProducts.map((product) => {
     return (
       <ProductCard
         key={product.id}
