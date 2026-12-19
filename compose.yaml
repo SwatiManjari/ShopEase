@@ -1,0 +1,7 @@
+services:
+  shopease:
+    build: .
+    container_name: shopease-container_name
+    ports:
+     - "8080:80"
+    restart: unless-stopped
