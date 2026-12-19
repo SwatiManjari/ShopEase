@@ -36,6 +36,10 @@ function App() {
       return [...prevCart, { ...product, quantity: 1 }];
     });
   }
+  function removeFromCart(productId) {
+    setCart((prevCart) => prevCart.filter((item) => item.id !== productId));
+  }
+
   function increaseQuantity(productId) {
     setCart((prevCart) =>
       prevCart.map((item) =>
@@ -79,6 +83,7 @@ function App() {
               cart={cart}
               increaseQuantity={increaseQuantity}
               decreaseQuantity={decreaseQuantity}
+              removeFromCart={removeFromCart}
             />
           }
         />

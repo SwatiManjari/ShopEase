@@ -1,4 +1,4 @@
-function Cart({ cart, increaseQuantity, decreaseQuantity }) {
+function Cart({ cart, increaseQuantity, decreaseQuantity, removeFromCart }) {
   if (cart.length === 0) {
     return (
       <div className="empty-cart">
@@ -36,6 +36,12 @@ function Cart({ cart, increaseQuantity, decreaseQuantity }) {
             </div>
 
             <p className="item-subtotal">₹{item.price * item.quantity}</p>
+            <button
+              className="remove-cart-btn"
+              onClick={() => removeFromCart(item.id)}
+            >
+              Remove
+            </button>
           </div>
         ))}
       </div>
