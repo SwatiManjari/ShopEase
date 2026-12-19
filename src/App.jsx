@@ -14,7 +14,34 @@ function App() {
   const [cart, setCart] = useState([]);
   const [favourites, setFavourites] = useState([]);
   function addToCart(product) {
-    setCart([...cart, product]);
+    setCart((prevCart) => {
+      const existingItem = prevCart.find((item) => item.id === product.id);
+      if (existingItem) {
+        return prevCart.map((item) =>
+          item.id === product.id
+            ? { ...item, quantity: item.quantity + 1 }
+            : item,
+        );
+      }
+
+      return [...prevCart, { ...product, quantity: 1 }];
+    });
+  }
+  function increaseQuantity(productId) {
+    setCart((prevCart) =>
+      prevCart.map((item) =>
+        item.id === productId ? { ...item, quantity: item.quantity + 1 } : item,
+      ),
+    );
+  }
+  function decreaseQuantity(productId) {
+    setCart((prevCart) =>
+      prevCart.map((item) =>
+        item.id === productId && item.quantity > 1
+          ? { ...item, quantity: item.quantity - 1 }
+          : item,
+      ),
+    );
   }
   function addToFavourites(product) {
     const alreadyExists = favourites.some((item) => item.id === product.id);
@@ -36,7 +63,16 @@ function App() {
             <Products addToCart={addToCart} addToFavourites={addToFavourites} />
           }
         />
-        <Route path="/cart" element={<Cart cart={cart} />} />
+        <Route
+          path="/cart"
+          element={
+            <Cart
+              cart={cart}
+              increaseQuantity={increaseQuantity}
+              decreaseQuantity={decreaseQuantity}
+            />
+          }
+        />
         <Route
           path="/products/:id"
           element={<ProductDetails addToCart={addToCart} />}

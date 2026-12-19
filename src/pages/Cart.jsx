@@ -1,4 +1,4 @@
-function Cart({ cart }) {
+function Cart({ cart, increaseQuantity, decreaseQuantity }) {
   if (cart.length === 0) {
     return <h1>Your Cart is Empty!</h1>;
   }
@@ -10,6 +10,11 @@ function Cart({ cart }) {
         <img src={item.image} alt={item.name} />
         <p>{item.category}</p>
         <p>{item.price}</p>
+        <div className="quantity-controls">
+          <button onClick={() => decreaseQuantity(item.id)}>-</button>
+          <span>{item.quantity}</span>
+          <button onClick={() => increaseQuantity(item.id)}>+</button>
+        </div>
       </div>
     );
   });
