@@ -204,7 +204,3 @@ This project helped me practise:
 - Using Nginx to serve production builds.
 - Managing containers using Docker Compose.
 - Using Docker volumes for development workflows.
-
-## Project Status
-
-Completed as a React and Docker learning project. Additional improvements and features may be added in the future.
