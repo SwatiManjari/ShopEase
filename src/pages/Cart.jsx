@@ -8,8 +8,10 @@ function Cart({ cart, increaseQuantity, decreaseQuantity }) {
       <div className="cart-item" key={item.id}>
         <h2>{item.name}</h2>
         <img src={item.image} alt={item.name} />
-        <p>{item.category}</p>
-        <p>{item.price}</p>
+        <div className="cart-item-details">
+          <p className="cart-category">{item.category}</p>
+          <p className="cart-price">₹{item.price}</p>
+        </div>
         <div className="quantity-controls">
           <button onClick={() => decreaseQuantity(item.id)}>-</button>
           <span>{item.quantity}</span>
