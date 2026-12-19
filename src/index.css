@@ -936,3 +936,27 @@ body {
 .remove-cart-btn:hover {
   background-color: #f5ceca;
 }
+
+.product-search {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  padding: 13px 16px;
+  margin: 25px auto 35px;
+  border: 1px solid #cbd8c9;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #26352a;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.product-search:focus {
+  border-color: #527a5a;
+  box-shadow: 0 0 0 3px rgba(82, 122, 90, 0.12);
+}
+
+.product-search::placeholder {
+  color: #89958a;
+}
